@@ -53,11 +53,27 @@ body {
   max-width: 46rem;
   min-height: 0;
   overflow: hidden;
-  margin-top: 5vh;
+  margin-top: 6vh;
+}
+
+.ts-panel--about {
+  margin-top: 25vh;
+}
+
+.ts-panel--experience {
+  margin-top: 25vh;
+}
+
+.ts-panel--projects {
+  margin-top: 15vh;
+}
+
+.ts-panel--education {
+  margin-top: 25vh;
 }
 
 .ts-panel-inner {
-  animation: ts-in 0.25s ease-out;
+  animation: ts-in 0.35s ease-out;
 }
 
 .ts-panel h2 {

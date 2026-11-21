@@ -44,15 +44,15 @@ const projects = [
     ],
     tech: "React, Java, Spring Boot, MySQL, Cypress",
   },
-  {
-    title: "This portfolio",
-    context: "The site you're on now.",
-    points: [
-      "Built with React and Vite, laid out like a game title screen, and deployed to GitHub Pages with GitHub Actions.",
-    ],
-    tech: "React, Vite, GitHub Actions",
-    link: { href: "https://github.com/AnkitBhandari10/AnkitBhandari10.github.io", label: "View the code" },
-  },
+  // {
+  //   title: "This portfolio",
+  //   context: "The site you're on now.",
+  //   points: [
+  //     "Built with React and Vite, laid out like a game title screen, and deployed to GitHub Pages with GitHub Actions.",
+  //   ],
+  //   tech: "React, Vite, GitHub Actions",
+  //   link: { href: "https://github.com/AnkitBhandari10/AnkitBhandari10.github.io", label: "View the code" },
+  // },
 ];
 
 const About = () => (
@@ -64,9 +64,8 @@ const About = () => (
       components for the company's websites.
     </p>
     <p>
-      At nwPlus HackCamp 2026, my team of four built Flockwork, a platform that helps UBC
-      students find study partners, and won Best Use of Auth0. Originally from Calgary, I'm
-      now based in Vancouver.
+      Recently, I took part in nwPlus' HackCamp 2026. My team of four built Flockwork, a platform that helps UBC students 
+      find study partners and swap skills with each other, and won Best Use of Auth0. 
     </p>
     <p className="ts-note">Currently looking for a January or Summer 2027 software engineering co-op.</p>
     
@@ -169,7 +168,7 @@ function App() {
     <div className="ts">
       <h1 className="ts-name">Ankit Bhandari</h1>
 
-      <main className="ts-panel" id="panel">
+      <main className={`ts-panel ts-panel--${active}`} id="panel">
         <div key={active} className="ts-panel-inner">
           <h2>{current.label}</h2>
           <Body />
