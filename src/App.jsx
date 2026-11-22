@@ -32,7 +32,7 @@ const projects = [
       "Contributed to the Auth0 integration that limits sign-up to UBC emails, alongside teammates who led the authentication work.",
     ],
     tech: "React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL, Auth0",
-    link: { href: "https://flockwork.app.space/", label: "Visit Flockwork" },
+    link: { href: "https://flock-work.vercel.app/", label: "Visit Flockwork" },
   },
   {
     title: "Flashidex",
